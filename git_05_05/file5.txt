@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 This is the fift file created in Feature/b1 brnach 
+=======
+This is the fiel5 created in master branch
+>>>>>>> master
